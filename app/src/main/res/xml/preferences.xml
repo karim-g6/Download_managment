@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="General">
+
+        <EditTextPreference
+            app:defaultValue="/storage/emulated/0/Download"
+            app:key="download_location"
+            app:title="Download Location"
+            app:useSimpleSummaryProvider="true" />
+
+        <ListPreference
+            app:defaultValue="3"
+            app:entries="@array/max_downloads_entries"
+            app:entryValues="@array/max_downloads_values"
+            app:key="max_concurrent_downloads"
+            app:title="Max Concurrent Downloads"
+            app:useSimpleSummaryProvider="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Notifications">
+
+        <SwitchPreferenceCompat
+            app:defaultValue="true"
+            app:key="notifications_enabled"
+            app:title="Enable Notifications" />
+
+        <SwitchPreferenceCompat
+            app:defaultValue="false"
+            app:dependency="notifications_enabled"
+            app:key="notification_sound"
+            app:title="Notification Sound" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

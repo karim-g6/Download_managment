@@ -1,0 +1,81 @@
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Download Manager</string>
+
+    <!-- General Actions -->
+    <string name="next" translatable="false">Next</string>
+    <string name="previous" translatable="false">Previous</string>
+    <string name="delete" translatable="false">Delete</string>
+    <string name="open" translatable="false">Open</string>
+    <string name="pause" translatable="false">Pause</string>
+    <string name="resume" translatable="false">Resume</string>
+    <string name="cancel" translatable="false">Cancel</string>
+    <string name="pause_all" translatable="false">Pause All</string>
+    <string name="resume_all" translatable="false">Resume All</string>
+    <string name="cancel_all" translatable="false">Cancel All</string>
+
+    <!-- Screens -->
+    <string name="screen_home" translatable="false">Home Screen</string>
+    <string name="screen_active_downloads" translatable="false">Active Downloads</string>
+    <string name="screen_completed_downloads" translatable="false">Completed Downloads</string>
+    <string name="screen_file_viewer" translatable="false">File Viewer</string>
+    <string name="screen_settings" translatable="false">Settings</string>
+    <string name="screen_logs" translatable="false">Logs</string>
+    <string name="first_fragment_label" translatable="false">First Fragment</string>
+    <string name="second_fragment_label" translatable="false">Second Fragment</string>
+
+    <!-- Buttons on Home Activity -->
+    <string name="btn_active_downloads" translatable="false">Active Downloads</string>
+    <string name="btn_completed_downloads" translatable="false">Completed Downloads</string>
+    <string name="btn_settings" translatable="false">Settings</string>
+    <string name="btn_logs" translatable="false">Logs</string>
+
+    <!-- Completed Download Adapter -->
+    <string name="completed_time" translatable="false">Completed: %1$s</string>
+    <string name="btn_open_file" translatable="false">Open</string>
+    <string name="btn_delete_file" translatable="false">Delete</string>
+
+    <!-- Active Download Adapter -->
+    <string name="btn_pause_resume" translatable="false">Pause/Resume</string>
+    <string name="btn_cancel" translatable="false">Cancel</string>
+    <string name="progress_percentage" translatable="false">%1$d%%</string>
+    <string name="no_active_downloads" translatable="false">No active downloads</string>
+
+    <!-- File Viewer Activity -->
+    <string name="tv_file_name_label" translatable="false">File Name:</string>
+    <string name="tv_file_path_label" translatable="false">File Path:</string>
+    <string name="btn_open_externally" translatable="false">Open Externally</string>
+    <string name="error_file_not_found" translatable="false">File does not exist</string>
+    <string name="error_reading_file" translatable="false">Error reading file content</string>
+    <string name="error_no_app_found" translatable="false">No app found to open this file</string>
+    <string name="error_path_not_provided" translatable="false">Error: File path not provided</string>
+    <string name="no_preview_available" translatable="false">No preview available</string>
+
+    <!-- Logs Activity -->
+    <string name="et_log_search_hint" translatable="false">Search logs...</string>
+    <string name="spinner_log_level_hint" translatable="false">Select log level</string>
+    <string name="log_level_info" translatable="false">INFO</string>
+    <string name="log_level_warning" translatable="false">WARNING</string>
+    <string name="log_level_error" translatable="false">ERROR</string>
+
+    <!-- Settings Activity -->
+    <string name="action_settings" translatable="false">Settings</string>
+    <string name="settings_screen_title" translatable="false">Settings</string>
+
+    <!-- Toast messages -->
+    <string name="toast_paused_all" translatable="false">Paused all downloads</string>
+    <string name="toast_resumed_all" translatable="false">Resumed all downloads</string>
+    <string name="toast_cancelled_all" translatable="false">Cancelled %1$d downloads</string>
+    <string name="toast_paused" translatable="false">Paused %1$s</string>
+    <string name="toast_resumed" translatable="false">Resumed %1$s</string>
+    <string name="toast_cancelled" translatable="false">Cancelled %1$s</string>
+    <string name="toast_deleted" translatable="false">Deleted %1$s</string>
+    <string name="toast_failed_delete" translatable="false">Failed to delete %1$s</string>
+
+    <!-- Placeholder / Lorem text -->
+    <string name="lorem_ipsum" translatable="false">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor,
+        dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas
+        ligula massa, varius a, semper congue, euismod non, mi.
+    </string>
+</resources>
